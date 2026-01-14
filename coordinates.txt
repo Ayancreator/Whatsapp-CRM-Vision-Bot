@@ -1,0 +1,28 @@
+
+searchbox Point(x=260, y=115)
+
+searchbox Point(x=716, y=767)
+
+searched contactPoint(x=225, y=191)
+
+searched contactPoint(x=225, y=191)
+
+searched contactPoint(x=1118, y=391)
+
+recieved messagePoint(x=472, y=636)
+
+recieved messagePoint(x=717, y=754)
+
+copy messagePoint(x=483, y=319)
+
+copy messagePoint(x=526, y=325)
+
+copy messagePoint(x=526, y=325)
+
+copy messagePoint(x=526, y=325)
+
+copy messagePoint(x=526, y=325)
+
+copy messagePoint(x=526, y=325)
+
+copy messagePoint(x=1069, y=569)
